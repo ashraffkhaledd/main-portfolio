@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <meta name="description" content="Ashraf Khaled — Web developer building responsive, MERN-stack websites and UIs.">
+    <title>Ashraf Khaled | Web Developer</title>
     <link rel="stylesheet" href="css.css">
 </head>
 
@@ -12,37 +13,69 @@
     <!-- Header with sticky navigation -->
     <header>
         <nav>
-            <ul>
+            <a href="#" class="logo" aria-label="Back to top">AK<span>.</span></a>
+
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false"
+                aria-controls="nav-links">
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#websites">Websites</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-            <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode">
-                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <circle cx="12" cy="12" r="4.5"></circle>
-                    <line x1="12" y1="2" x2="12" y2="4.5"></line>
-                    <line x1="12" y1="19.5" x2="12" y2="22"></line>
-                    <line x1="4.22" y1="4.22" x2="5.94" y2="5.94"></line>
-                    <line x1="18.06" y1="18.06" x2="19.78" y2="19.78"></line>
-                    <line x1="2" y1="12" x2="4.5" y2="12"></line>
-                    <line x1="19.5" y1="12" x2="22" y2="12"></line>
-                    <line x1="4.22" y1="19.78" x2="5.94" y2="18.06"></line>
-                    <line x1="18.06" y1="5.94" x2="19.78" y2="4.22"></line>
-                </svg>
-                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"></path>
-                </svg>
-            </button>
+
+            <div class="right-part">
+                <div class="header-actions">
+                    <a href="https://drive.google.com/drive/folders/1agQPVYT0m0IIUGMBFvEVMDsUiBpcZDc3" class="cv-link"
+                        target="_blank" rel="noopener noreferrer">CV</a>
+
+                    <a href="https://github.com/ashraffkhaledd" class="social-link" target="_blank"
+                        rel="noopener noreferrer" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill="currentColor"
+                                d="M12 .5A12 12 0 0 0 8.21 23.4c.6.11.82-.26.82-.58v-2.02c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.78-1.34-1.78-1.09-.75.08-.74.08-.74 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.8 1.31 3.48.99.11-.78.42-1.31.76-1.61-2.66-.3-5.46-1.33-5.46-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.38 11.38 0 0 1 6.02 0c2.28-1.55 3.29-1.23 3.29-1.23.67 1.65.25 2.88.13 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.82 1.12.82 2.26v3.35c0 .32.21.7.83.58A12 12 0 0 0 12 .5Z" />
+                        </svg>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/ashrafkhaledd/" class="social-link" target="_blank"
+                        rel="noopener noreferrer" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill="currentColor"
+                                d="M6.94 8.5A1.56 1.56 0 1 1 6.94 5.4a1.56 1.56 0 0 1 0 3.1ZM5.5 9.7h2.88v8.8H5.5V9.7Zm4.67 0h2.76v1.2h.04c.38-.72 1.33-1.48 2.72-1.48 2.91 0 3.45 1.91 3.45 4.4v4.68h-2.88v-4.38c0-1.04-.02-2.38-1.45-2.38-1.45 0-1.67 1.13-1.67 2.3v4.46h-2.88V9.7Z" />
+                        </svg>
+                    </a>
+                </div>
+
+                <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4.5"></circle>
+                        <line x1="12" y1="2" x2="12" y2="4.5"></line>
+                        <line x1="12" y1="19.5" x2="12" y2="22"></line>
+                        <line x1="4.22" y1="4.22" x2="5.94" y2="5.94"></line>
+                        <line x1="18.06" y1="18.06" x2="19.78" y2="19.78"></line>
+                        <line x1="2" y1="12" x2="4.5" y2="12"></line>
+                        <line x1="19.5" y1="12" x2="22" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.94" y2="18.06"></line>
+                        <line x1="18.06" y1="5.94" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"></path>
+                    </svg>
+                </button>
+            </div>
         </nav>
     </header>
 
     <!-- Hero section -->
     <section class="hero">
-        <h1>Ashraf khaled</h1>
+        <h1>Ashraf Khaled</h1>
         <p>Web Developer<span class="hero-pipe">|</span></p>
+        <a href="#websites" class="hero-cta">See my work</a>
     </section>
 
     <!-- About section -->
@@ -59,7 +92,7 @@
             </div>
             <div class="about-image">
                 <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Coding workspace"
-                    class="profile-img">
+                    class="profile-img" loading="lazy">
             </div>
         </div>
     </section>
@@ -88,29 +121,32 @@
             <article class="website-card">
                 <h3><span class="project-icon">🛍️</span> Lama</h3>
                 <p>E-commerce built with Next.js.</p>
-                <a href="https://lama-ijgim4k3r-ashraf-khaleds-projects.vercel.app/" class="website-link">View
-                    Website</a>
+                <a href="https://lama-ijgim4k3r-ashraf-khaleds-projects.vercel.app/" class="website-link"
+                    target="_blank" rel="noopener noreferrer">View Website</a>
             </article>
             <article class="website-card">
                 <h3><span class="project-icon">🛒</span> Fresh Cart</h3>
                 <p>E-commerce built with React.js.</p>
                 <a href="https://e-commerce-react-gsdr-mx2odggz6-ashraf-khaleds-projects.vercel.app/register"
-                    class="website-link">View Website</a>
+                    class="website-link" target="_blank" rel="noopener noreferrer">View Website</a>
             </article>
             <article class="website-card">
                 <h3><span class="project-icon">📦</span> Products management</h3>
                 <p>CRUD System.</p>
-                <a href="https://ashraffkhaledd.github.io/CRUD-/" class="website-link">View Website</a>
+                <a href="https://ashraffkhaledd.github.io/CRUD-/" class="website-link" target="_blank"
+                    rel="noopener noreferrer">View Website</a>
             </article>
             <article class="website-card">
                 <h3><span class="project-icon">🎮</span> Minecraft game</h3>
                 <p>Vanilla JS.</p>
-                <a href="https://ashraffkhaledd.github.io/minecraft/" class="website-link">View Website</a>
+                <a href="https://ashraffkhaledd.github.io/minecraft/" class="website-link" target="_blank"
+                    rel="noopener noreferrer">View Website</a>
             </article>
             <article class="website-card">
                 <h3><span class="project-icon">💼</span> Personal Portfolio</h3>
                 <p>Showcasing web design, responsive layout, and featured projects.</p>
-                <a href="https://ashraffkhaledd.github.io/My-portfolio/" class="website-link">View Portfolio</a>
+                <a href="https://ashraffkhaledd.github.io/My-portfolio/" class="website-link" target="_blank"
+                    rel="noopener noreferrer">View Portfolio</a>
             </article>
         </div>
     </section>
@@ -118,20 +154,24 @@
     <!-- Contact form -->
     <section id="contact" class="contact soft-transition">
         <h2>Contact Me</h2>
-        <form>
+        <form id="contact-form" novalidate>
             <div class="form-group">
                 <label for="name">Name:</label>
                 <input type="text" id="name" name="name" required>
+                <span class="field-error" data-for="name"></span>
             </div>
             <div class="form-group">
                 <label for="email">Email:</label>
                 <input type="email" id="email" name="email" required>
+                <span class="field-error" data-for="email"></span>
             </div>
             <div class="form-group">
                 <label for="message">Message:</label>
                 <textarea id="message" name="message" required></textarea>
+                <span class="field-error" data-for="message"></span>
             </div>
             <button type="submit">Send Message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
         </form>
     </section>
 
@@ -139,7 +179,16 @@
         <p>&copy; 2024 Ashraf Khaled</p>
     </footer>
 
+    <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">
+        <svg class="back-to-top-ring" viewBox="0 0 56 56" aria-hidden="true">
+            <circle class="ring-track" cx="28" cy="28" r="25"></circle>
+            <circle class="ring-progress" id="ring-progress" cx="28" cy="28" r="25"></circle>
+        </svg>
+        <!-- icon removed to present a minimal ring-only button -->
+    </button>
+
     <script>
+        /* ---------- Dark mode toggle ---------- */
         const themeToggle = document.getElementById('theme-toggle');
         const root = document.body;
         const savedTheme = localStorage.getItem('theme');
@@ -161,6 +210,130 @@
 
         themeToggle.addEventListener('animationend', () => {
             themeToggle.classList.remove('spin');
+        });
+
+        /* ---------- Mobile nav toggle ---------- */
+        const navToggle = document.getElementById('nav-toggle');
+        const navLinks = document.getElementById('nav-links');
+
+        navToggle.addEventListener('click', () => {
+            const isOpen = navLinks.classList.toggle('open');
+            navToggle.classList.toggle('open', isOpen);
+            navToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+
+        navLinks.querySelectorAll('a').forEach((link) => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('open');
+                navToggle.classList.remove('open');
+                navToggle.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        /* ---------- Scrollspy: highlight the active nav link ---------- */
+        const sections = document.querySelectorAll('section[id]');
+        const navAnchors = navLinks.querySelectorAll('a');
+
+        const setActiveLink = () => {
+            let currentId = '';
+            const scrollPos = window.scrollY + window.innerHeight * 0.3;
+
+            sections.forEach((section) => {
+                if (scrollPos >= section.offsetTop) {
+                    currentId = section.id;
+                }
+            });
+
+            navAnchors.forEach((link) => {
+                link.classList.toggle('active', link.getAttribute('href') === `#${currentId}`);
+            });
+        };
+
+        window.addEventListener('scroll', setActiveLink, { passive: true });
+        setActiveLink();
+
+        /* ---------- Back to top button with scroll-progress ring ---------- */
+        const backToTop = document.getElementById('back-to-top');
+        const ringProgress = document.getElementById('ring-progress');
+        const RING_RADIUS = 25;
+        const RING_CIRCUMFERENCE = 2 * Math.PI * RING_RADIUS;
+
+        ringProgress.style.strokeDasharray = String(RING_CIRCUMFERENCE);
+        ringProgress.style.strokeDashoffset = String(RING_CIRCUMFERENCE);
+
+        // accessibility: hidden from assistive tech and tab order when not visible
+        backToTop.setAttribute('aria-hidden', 'true');
+        backToTop.setAttribute('tabindex', '-1');
+
+        const VISIBILITY_THRESHOLD = 200; // show earlier but subtly
+
+        const updateScrollProgress = () => {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = docHeight > 0 ? Math.min(scrollTop / docHeight, 1) : 0;
+
+            // smooth the ring update slightly
+            const offset = Math.round(RING_CIRCUMFERENCE * (1 - progress));
+            ringProgress.style.strokeDashoffset = String(offset);
+
+            const shouldShow = scrollTop > VISIBILITY_THRESHOLD;
+            backToTop.classList.toggle('visible', shouldShow);
+
+            if (shouldShow) {
+                backToTop.removeAttribute('aria-hidden');
+                backToTop.removeAttribute('tabindex');
+            } else {
+                backToTop.setAttribute('aria-hidden', 'true');
+                backToTop.setAttribute('tabindex', '-1');
+            }
+        };
+
+        window.addEventListener('scroll', updateScrollProgress, { passive: true });
+        updateScrollProgress();
+
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            // hide after action for clarity
+            setTimeout(() => updateScrollProgress(), 600);
+        });
+
+        /* ---------- Contact form: lightweight client-side validation ---------- */
+        const form = document.getElementById('contact-form');
+        const formStatus = document.getElementById('form-status');
+
+        const validators = {
+            name: (value) => value.trim().length >= 2 || 'Please enter your name.',
+            email: (value) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value.trim()) || 'Please enter a valid email.',
+            message: (value) => value.trim().length >= 10 || 'Message should be at least 10 characters.',
+        };
+
+        form.addEventListener('submit', (event) => {
+            event.preventDefault();
+            let isValid = true;
+
+            Object.keys(validators).forEach((fieldName) => {
+                const field = form.elements[fieldName];
+                const errorEl = form.querySelector(`.field-error[data-for="${fieldName}"]`);
+                const result = validators[fieldName](field.value);
+
+                if (result === true) {
+                    errorEl.textContent = '';
+                    field.removeAttribute('aria-invalid');
+                } else {
+                    errorEl.textContent = result;
+                    field.setAttribute('aria-invalid', 'true');
+                    isValid = false;
+                }
+            });
+
+            if (!isValid) {
+                formStatus.textContent = '';
+                return;
+            }
+
+            // No backend is wired up yet — this simply confirms the form works.
+            formStatus.textContent = `Thanks, ${form.elements.name.value.trim()}! Your message is ready to send once a backend/email service is connected.`;
+            form.reset();
         });
     </script>
 </body>
